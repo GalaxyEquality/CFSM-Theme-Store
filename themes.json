@@ -369,6 +369,24 @@
       "branch": "dist",
       "author": "GalaxyEquality",
       "stars": 0
+    },
+    {
+      "id": "dragonboll",
+      "title": "DragonBoll",
+      "cover": "https://raw.githubusercontent.com/cloud-mk/CFSM-Theme-DragonBoll/main/docs/cover.png",
+      "tags": [
+        "DragonBoll",
+        "Comic",
+        "Mobile"
+      ],
+      "description": {
+        "zh-CN": "手绘漫画风监控主题。蓝色服务器插画区分在线与离线，卡片展示实时上下行、流量配额、多线路延迟与丢包，支持历史图表和手机布局。",
+        "en": "A hand-drawn comic theme with illustrated server states, live upload and download rates, traffic quotas, multi-route latency and packet loss, history charts and a responsive mobile layout."
+      },
+      "url": "https://github.com/cloud-mk/CFSM-Theme-DragonBoll",
+      "branch": "dist",
+      "author": "cloud-mk",
+      "stars": 0
     }
   ]
 }
